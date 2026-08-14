@@ -7,10 +7,23 @@ def reverse_string(text):
 
 
 def count_words(sentence):
-    """Counts the number of words in a sentence."""
+    """
+    Count the words in a sentence separated by whitespace.
+    
+    Parameters:
+        sentence (str): The sentence whose words are counted.
+    
+    Returns:
+        int: The number of whitespace-separated words.
+    """
     return len(sentence.split())
 
 
 def celsius_to_fahrenheit(celsius):
-    """Converts a Celsius temperature to Fahrenheit."""
+    """
+    Converts a Celsius temperature to Fahrenheit.
+    
+    Returns:
+    	float: The equivalent temperature in Fahrenheit.
+    """
     return (celsius * 9 / 5) + 32
